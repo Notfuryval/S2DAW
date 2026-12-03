@@ -1,0 +1,9 @@
+model\Categoria.class
+dao\CategoriaDAO.class
+model\Lugar.class
+model\Evento.class
+controller\EventoServlet$ResultadoFormulario.class
+controller\EventoServlet.class
+dao\LugarDAO.class
+dao\EventoDAO.class
+conexion\ConnectionFactory.class
